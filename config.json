@@ -1,0 +1,19 @@
+{
+  "audio": {
+    "device": null,
+    "samplerate": 44100,
+    "blocksize": 512,
+    "channels": 1
+  },
+  "detection": {
+    "noise_floor_db": -50.0,
+    "threshold_factor": 2.2,
+    "min_interval_ms": 50.0,
+    "method": "spectral_flux"
+  },
+  "reference": {
+    "target_bpm": 100.0,
+    "subdivision": 1,
+    "audible_click": true
+  }
+}
